@@ -28,10 +28,6 @@ on:
         required: false
         default: "4:5"
       size:
-        description: "רזולוציה: 2K רגיל, 4K פי-שניים"
-        required: false
-        default: "2K"
-      size:
         description: "רזולוציה: 2K רגיל, 4K פי-שניים (איטי ויקר יותר)"
         required: false
         default: "2K"
