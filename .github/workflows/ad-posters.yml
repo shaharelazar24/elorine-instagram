@@ -27,6 +27,10 @@ on:
         description: "יחס מסך: 4:5 פיד, 9:16 סטורי מסך מלא, 3:4, 1:1"
         required: false
         default: "4:5"
+      size:
+        description: "רזולוציה: 2K רגיל, 4K פי-שניים (איטי ויקר יותר)"
+        required: false
+        default: "2K"
 
 permissions:
   contents: write
@@ -42,7 +46,7 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.1-flash-image' }}
-      GEMINI_IMAGE_SIZE: ${{ vars.GEMINI_IMAGE_SIZE || '2K' }}
+      GEMINI_IMAGE_SIZE: ${{ github.event.inputs.size || vars.GEMINI_IMAGE_SIZE || '2K' }}
       SHOPIFY_STORE: ${{ vars.SHOPIFY_STORE }}
       SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
       SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
