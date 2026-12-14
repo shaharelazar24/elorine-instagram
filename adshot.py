@@ -120,6 +120,9 @@ def main() -> None:
     #  הסופי. pipeline קורא את שניהם מהמשתנים האלה.
     P.BRAND_KIT["output_spec"]["aspect_ratio"] = ratio
     P.FEED_W, P.FEED_H = RATIOS[ratio]
+    #  ב-4K שומרים את הרזולוציה האמיתית שג'מיני מחזיר, פי שניים.
+    if str(P.GEMINI_IMAGE_SIZE).upper() == "4K":
+        P.FEED_W, P.FEED_H = P.FEED_W * 2, P.FEED_H * 2
 
     out = P.ROOT / "studio" / "out"
     out.mkdir(parents=True, exist_ok=True)
