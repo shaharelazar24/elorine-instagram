@@ -1,0 +1,167 @@
+[
+  {
+    "type": "carousel",
+    "handle": "eleonora-white",
+    "title": "שמלת סלסט | מקסי",
+    "dress_name": "סלסט",
+    "product_url": "https://elorine.co.il/products/eleonora-white",
+    "price_ils": "559.0",
+    "items": [
+      {
+        "colour": "לבן",
+        "path": "posts/2026-12-20/eleonora-white__1.jpg",
+        "background": "poolside_loungers",
+        "background_he": "מרפסת בריכה ומיטות שיזוף",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 931
+        }
+      },
+      {
+        "colour": "אוניקס",
+        "path": "posts/2026-12-20/eleonora-white__2.jpg",
+        "background": "poolside_loungers",
+        "background_he": "מרפסת בריכה ומיטות שיזוף",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 1084
+        }
+      },
+      {
+        "colour": "שוקולד",
+        "path": "posts/2026-12-20/eleonora-white__3.jpg",
+        "background": "poolside_loungers",
+        "background_he": "מרפסת בריכה ומיטות שיזוף",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 1030
+        }
+      },
+      {
+        "colour": "צהוב חמאה",
+        "path": "posts/2026-12-20/eleonora-white__4.jpg",
+        "background": "poolside_loungers",
+        "background_he": "מרפסת בריכה ומיטות שיזוף",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 977
+        }
+      },
+      {
+        "colour": "תכלת",
+        "path": "posts/2026-12-20/eleonora-white__5.jpg",
+        "background": "poolside_loungers",
+        "background_he": "מרפסת בריכה ומיטות שיזוף",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 1097
+        }
+      }
+    ],
+    "caption": "שמלת סלסט · ELORINE\nמקסי על-זמנית, שילוב מרשים של מבנה מוקפד וזרימה מתוחכמת.\nאותה שמלה ב-5 גוונים — לבן, אוניקס, שוקולד, צהוב חמאה ותכלת. איזה שלך? גללי ▶️\n🤍 לצפייה באתר – הקישור בביו.\n#ELORINE #אופנה_ישראלית #אלגנטיות #שמלת_מקסי",
+    "generated_at": "2026-12-20T13:20:23.924942+00:00",
+    "published_ig": false,
+    "published_fb": false
+  },
+  {
+    "type": "carousel",
+    "handle": "esther-velvet-mini-dress",
+    "title": "שמלת אסתר | קטיפה מיני",
+    "dress_name": "אסתר",
+    "product_url": "https://elorine.co.il/products/esther-velvet-mini-dress",
+    "price_ils": "289.0",
+    "items": [
+      {
+        "colour": "בורדו",
+        "path": "posts/2026-12-20/esther-velvet-mini-dress__1.jpg",
+        "background": "palace_hall",
+        "background_he": "ארמון / מלון אירופאי קלאסי",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 927
+        }
+      },
+      {
+        "colour": "שחור",
+        "path": "posts/2026-12-20/esther-velvet-mini-dress__2.jpg",
+        "background": "palace_hall",
+        "background_he": "ארמון / מלון אירופאי קלאסי",
+        "quality": {
+          "source_px": "1856x2304",
+          "output_px": "1600x2000",
+          "true_height": 2304,
+          "upscaled": false,
+          "kb": 940
+        }
+      }
+    ],
+    "caption": "שמלת אסתר · ELORINE\nבד בתחושת קטיפה לדרמה מלכותית, בבורדו עמוק או בשחור.\nבשני גוונים — בורדו ושחור. איזה שלך? גללי ▶️\n🤍 לצפייה באתר – הקישור בביו.\n#ELORINE #אופנה_ישראלית #אלגנטיות #שמלת_מיני #קטיפה #שמלה_שחורה",
+    "generated_at": "2026-12-20T13:21:37.681598+00:00",
+    "published_ig": false,
+    "published_fb": false
+  },
+  {
+    "quality": {
+      "source_px": "1856x2304",
+      "output_px": "1600x2000",
+      "true_height": 2304,
+      "upscaled": false,
+      "kb": 893
+    },
+    "type": "single",
+    "handle": "sapphire",
+    "title": "שמלת קוקו | סאטן מקסי כחול כהה",
+    "dress_name": "קוקו",
+    "product_url": "https://elorine.co.il/products/sapphire",
+    "price_ils": "369.0",
+    "background": "villa_arch_pool",
+    "background_he": "קשת וילה אל הבריכה",
+    "image_path": "posts/2026-12-20/sapphire.jpg",
+    "caption": "שמלת קוקו · ELORINE\nדרפינג אמנותי שמחליק על הגוף ומדגיש כל קימור, יוקרה בתנועה.\n🤍 לצפייה באתר – הקישור בביו.\n#ELORINE #אופנה_ישראלית #אלגנטיות #שמלת_מקסי #סאטן",
+    "alt_text": "שמלת קוקו של ELORINE, blue, satin, silk, floor-length maxi, על רקע קשת וילה אל הבריכה.",
+    "generated_at": "2026-12-20T13:22:33.397592+00:00",
+    "published_ig": false,
+    "published_fb": false
+  },
+  {
+    "quality": {
+      "source_px": "1856x2304",
+      "output_px": "1600x2000",
+      "true_height": 2304,
+      "upscaled": false,
+      "kb": 727
+    },
+    "type": "single",
+    "handle": "camilla-blue",
+    "title": "שמלת נדיה | מקסי תכלת",
+    "dress_name": "נדיה",
+    "product_url": "https://elorine.co.il/products/camilla-blue",
+    "price_ils": "559.0",
+    "background": "villa_quiet",
+    "background_he": "וילה אירופאית מינימליסטית עם הצצה לבריכה",
+    "image_path": "posts/2026-12-20/camilla-blue.jpg",
+    "caption": "שמלת נדיה · ELORINE\nכיווצים מודרניים שזורמים ברכות נוזלית, בגוון תכלת חלומי.\n🤍 לצפייה באתר – הקישור בביו.\n#ELORINE #אופנה_ישראלית #אלגנטיות #שמלת_מקסי",
+    "alt_text": "שמלת נדיה של ELORINE, powder blue, blue, floor-length maxi, על רקע וילה אירופאית מינימליסטית עם הצצה לבריכה.",
+    "generated_at": "2026-12-20T13:23:28.866080+00:00",
+    "published_ig": false,
+    "published_fb": false
+  }
+]
