@@ -707,6 +707,30 @@
       "type": "carousel",
       "media_id": "18085273292347767",
       "at": "2026-11-24T07:39:31.482763+00:00"
+    },
+    "eleonora-white": {
+      "name": "סלסט",
+      "type": "carousel",
+      "media_id": "18668454253061423",
+      "at": "2026-12-20T13:24:26.844510+00:00"
+    },
+    "esther-velvet-mini-dress": {
+      "name": "אסתר",
+      "type": "carousel",
+      "media_id": "17959125150277545",
+      "at": "2026-12-20T13:25:00.412141+00:00"
+    },
+    "sapphire": {
+      "name": "קוקו",
+      "type": "single",
+      "media_id": "17882337657650975",
+      "at": "2026-12-20T13:25:22.788341+00:00"
+    },
+    "camilla-blue": {
+      "name": "נדיה",
+      "type": "single",
+      "media_id": "18134082613854940",
+      "at": "2026-12-20T13:25:42.144276+00:00"
     }
   },
   "seeded_names": [
@@ -792,7 +816,7 @@
     "שרון"
   ],
   "seed_source": "Instagram @elorine.il caption scan, 124 posts, 2026-08-24",
-  "updated_at": "2026-12-20T13:23:28.866425+00:00",
+  "updated_at": "2026-12-20T13:25:50.145146+00:00",
   "atmosphere_used": [
     "linen_sea_breeze",
     "boutique_rail",
